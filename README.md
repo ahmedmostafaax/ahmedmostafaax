@@ -1,3 +1,5 @@
+<a href="https://github.com/ahmedmostafaax/ahmedmostafaax/raw/main/Ahmed_Mostafa_Full_Stack_CV.pdf" download><img src="https://img.shields.io/badge/%F0%9F%93%84_Full_Stack_CV-238636?style=for-the-badge&logoColor=white" alt="Full Stack CV" /></a>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:9B51E0&height=100&section=header" width="100%" alt="Header wave" />
 
 <div align="center">
