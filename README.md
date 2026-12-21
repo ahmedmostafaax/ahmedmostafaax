@@ -1,4 +1,4 @@
-<a href="https://github.com/ahmedmostafaax/ahmedmostafaax/raw/main/Ahmed_Mostafa_Full_Stack_CV.pdf" download><img src="https://img.shields.io/badge/%F0%9F%93%84_Full_Stack_CV-238636?style=for-the-badge&logoColor=white" alt="Full Stack CV" /></a>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:9B51E0&height=100&section=header" width="100%" alt="Header wave" />
 
@@ -134,6 +134,8 @@ An enterprise network built in Cisco Packet Tracer across three sites: VLANs and
   <a href="https://www.linkedin.com/in/ahmed-mostafa0x" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://ahmed-mostafa-portfolio.onrender.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-007ACC?style=for-the-badge&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/ahmedmostafaax" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  
+  <a href="https://github.com/ahmedmostafaax/ahmedmostafaax/raw/main/Ahmed_Mostafa_Full_Stack_CV.pdf" download><img src="https://img.shields.io/badge/%F0%9F%93%84_Full_Stack_CV-238636?style=for-the-badge&logoColor=white" alt="Full Stack CV" /></a>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F80ED,100:9B51E0&height=100&section=footer" width="100%" alt="Footer wave" />
